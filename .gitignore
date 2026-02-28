@@ -1,0 +1,50 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+env/
+venv/
+
+# Datasets & Models (Crucial)
+data/
+outputs/
+checkpoints/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Logs, reports & visualizations
+runs/
+wandb/
+*.log
+benchmark_report.json
+loss_curves.png
+*.png
+*.jpg
+
+# Cache directories
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Kaggle / HuggingFace hub cache
+~/.cache/kagglehub/
+~/.cache/huggingface/
+*.arrow
+*.parquet
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
